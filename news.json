@@ -1,69 +1,69 @@
 {
- "date": "2026-11-28",
- "dateLabel": "Sat 28 Nov 2026",
+ "date": "2026-11-29",
+ "dateLabel": "Sun 29 Nov 2026",
  "items": [
   {
    "section": "World",
-   "headline": "US military disables ship trying to breach Iran blockade",
-   "summary": "The merchant vessel was stopped near the Strait of Hormuz, the US military said.",
-   "source": "Al Jazeera, 27 Nov",
-   "url": "https://www.aljazeera.com/where/united-states/"
-  },
-  {
-   "section": "World",
-   "headline": "Kyiv offers Black Sea ceasefire to protect grain exports",
-   "summary": "Ukraine proposed a truce at sea to keep its grain shipments moving.",
-   "source": "Al Jazeera, 27 Nov",
-   "url": "https://www.aljazeera.com/where/united-states/"
-  },
-  {
-   "section": "World",
-   "headline": "Italy says Iranian-made drone killed two Italians in Kuwait",
-   "summary": "Foreign Minister Antonio Tajani said the drone used in the deadly strike in Kuwait was made in Iran.",
+   "headline": "Russia and Ukraine hit each other's energy sites; 10 killed",
+   "summary": "Both sides struck energy infrastructure as attacks killed at least 10 people.",
    "source": "Al Jazeera, 28 Nov",
-   "url": "https://www.aljazeera.com/tag/donald-trump/"
-  },
-  {
-   "section": "Business",
-   "headline": "FTSE 100 ends week up 3.4% as miners and banks rally",
-   "summary": "The index rose 0.84% on Friday to 10,698.81, helped by stronger gold and copper prices and a rebound in US shares.",
-   "source": "Ad Hoc News, 27 Nov",
-   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-0-84-prozent-higher-as-miners-and-banks-rally/70563092"
-  },
-  {
-   "section": "Business",
-   "headline": "Norse Atlantic files for bankruptcy and halts flights",
-   "summary": "The low-cost transatlantic airline has stopped flying and selling tickets.",
-   "source": "Al Jazeera, 27 Nov",
-   "url": "https://www.aljazeera.com/where/united-states/"
-  },
-  {
-   "section": "Business",
-   "headline": "Bank of England December rate rise still on the table",
-   "summary": "London outpaced Frankfurt and Paris on Friday, with rate-setters keeping open the option of a December hike.",
-   "source": "24/7 Wall St., 27 Nov",
-   "url": "https://247wallst.com/cards/london-finished-above-14-000-and-outpaced-both-frankfurt-and-ftse-market-bell-01m8expctec9wsdegdraqvkq47"
-  },
-  {
-   "section": "AI & agents",
-   "headline": "OpenAI countersues Apple over trade secrets",
-   "summary": "The legal fight between the two companies escalates as the AI race heats up.",
-   "source": "Al Jazeera, 27 Nov",
    "url": "https://www.aljazeera.com/news/"
   },
   {
-   "section": "AI & agents",
-   "headline": "Restricted Nvidia chips traced to Shanghai data centre, Bloomberg says",
-   "summary": "The Blackwell chips, barred from sale to China, were linked to a centre tied to the woman in Jensen Huang's affair scandal.",
-   "source": "AI Frontier Daily, 27 Nov",
-   "url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-27"
+   "section": "World",
+   "headline": "Israeli strike on Doctors Without Borders Gaza clinic kills two staff",
+   "summary": "The charity described the strike on its clinic as a direct hit.",
+   "source": "Al Jazeera, 28 Nov",
+   "url": "https://www.aljazeera.com/tag/israel-palestine-conflict/"
+  },
+  {
+   "section": "World",
+   "headline": "Court rejects Argentina's bid to halt UK oil work near Falklands",
+   "summary": "Argentina had asked the court to stop British oil activity close to the islands.",
+   "source": "Al Jazeera, 28 Nov",
+   "url": "https://www.aljazeera.com/europe/"
+  },
+  {
+   "section": "Business",
+   "headline": "DWP confirms deliberate cyberattack took services offline",
+   "summary": "Britain's biggest-spending department pulled several web services after the attack was detected on Thursday night; benefit payments are continuing.",
+   "source": "ABC News, 28 Nov",
+   "url": "https://abcnews.com/Business/wireStory/uks-biggest-spending-government-department-confirms-hit-cyberattack-138501313"
+  },
+  {
+   "section": "Business",
+   "headline": "92 Labour MPs oppose Rosebank oilfield",
+   "summary": "The rebellion adds pressure on Prime Minister Andy Burnham over the North Sea project.",
+   "source": "Daily Digest, 28 Nov",
+   "url": "https://dailydigest.com/archive/2026/11/28/"
+  },
+  {
+   "section": "Business",
+   "headline": "Nvidia halts server shipments to four Southeast Asian countries",
+   "summary": "Partners were told to stop sending servers with Nvidia chips to Malaysia, Singapore, Thailand and Indonesia, the FT reported.",
+   "source": "Sam on AI (citing FT and Reuters), 28 Nov",
+   "url": "https://samonai.substack.com/p/ai-brief-november-28-2026"
   },
   {
    "section": "AI & agents",
-   "headline": "US regulator clears AI tool that predicts breast cancer risk",
-   "summary": "The FDA approved DeepHealth's tool, which assesses risk using existing 3D mammogram scans.",
-   "source": "RIO Rundown, 27 Nov",
-   "url": "https://riorundown.substack.com/p/ai-news-nov-27-2026-ai-infrastructure"
+   "headline": "Google sets deadline for Workspace AI agents to switch to MCP",
+   "summary": "Agents will have to use secure interfaces instead of older APIs from 2027, with user confirmations and audit logs by default.",
+   "source": "Sam on AI and RIO Rundown, 28 Nov",
+   "url": "https://samonai.substack.com/p/ai-brief-november-28-2026"
+  },
+  {
+   "section": "AI & agents",
+   "headline": "Tencent publishes AI drug discovery breakthrough in Nature",
+   "summary": "The Chinese tech firm's paper shows how AI can speed up finding new medicines.",
+   "source": "SCMP via RIO Rundown, 28 Nov",
+   "url": "https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure"
+  },
+  {
+   "section": "AI & agents",
+   "headline": "Kenya wants human approval for AI agent payments",
+   "summary": "The proposal would require a person to sign off on payments that AI agents make.",
+   "source": "Sam on AI, 28 Nov",
+   "url": "https://samonai.substack.com/p/ai-brief-november-28-2026"
   }
  ]
 }
