@@ -1,69 +1,69 @@
 {
- "date": "2026-11-29",
- "dateLabel": "Sun 29 Nov 2026",
+ "date": "2026-11-30",
+ "dateLabel": "Mon 30 Nov 2026",
  "items": [
   {
    "section": "World",
-   "headline": "Russia and Ukraine hit each other's energy sites; 10 killed",
-   "summary": "Both sides struck energy infrastructure as attacks killed at least 10 people.",
-   "source": "Al Jazeera, 28 Nov",
+   "headline": "Spain swings right as Vox nears power",
+   "summary": "Prime Minister Pedro Sanchez lost Sunday's snap election, and the far-right Vox party could enter national government for the first time since 1975.",
+   "source": "Al Jazeera, 29 Nov",
+   "url": "https://www.aljazeera.com/"
+  },
+  {
+   "section": "World",
+   "headline": "Australia's Labor suffers landslide defeat in Victoria",
+   "summary": "The party lost heavily in the state election.",
+   "source": "Al Jazeera, 29 Nov",
    "url": "https://www.aljazeera.com/news/"
   },
   {
    "section": "World",
-   "headline": "Israeli strike on Doctors Without Borders Gaza clinic kills two staff",
-   "summary": "The charity described the strike on its clinic as a direct hit.",
-   "source": "Al Jazeera, 28 Nov",
-   "url": "https://www.aljazeera.com/tag/israel-palestine-conflict/"
-  },
-  {
-   "section": "World",
-   "headline": "Court rejects Argentina's bid to halt UK oil work near Falklands",
-   "summary": "Argentina had asked the court to stop British oil activity close to the islands.",
-   "source": "Al Jazeera, 28 Nov",
-   "url": "https://www.aljazeera.com/europe/"
+   "headline": "China insists on 'reunification' after Taiwan ruling party gains",
+   "summary": "Beijing restated its position after the governing party did well in Taiwan's polls.",
+   "source": "Al Jazeera, 29 Nov",
+   "url": "https://www.aljazeera.com/news/"
   },
   {
    "section": "Business",
-   "headline": "DWP confirms deliberate cyberattack took services offline",
-   "summary": "Britain's biggest-spending department pulled several web services after the attack was detected on Thursday night; benefit payments are continuing.",
-   "source": "ABC News, 28 Nov",
-   "url": "https://abcnews.com/Business/wireStory/uks-biggest-spending-government-department-confirms-hit-cyberattack-138501313"
+   "headline": "Huang's testimony and US jobs data top the week",
+   "summary": "Investors will watch Nvidia's CEO testify over export rules, with sentiment still fragile after swings in tech, gold and bitcoin.",
+   "source": "IG week ahead, 30 Nov",
+   "url": "https://www.ig.com/uk/trading-subscriptions/week-ahead"
   },
   {
    "section": "Business",
-   "headline": "92 Labour MPs oppose Rosebank oilfield",
-   "summary": "The rebellion adds pressure on Prime Minister Andy Burnham over the North Sea project.",
-   "source": "Daily Digest, 28 Nov",
-   "url": "https://dailydigest.com/archive/2026/11/28/"
+   "headline": "Bank of England warns AI financing tops $4 trillion",
+   "summary": "The Bank said that debt could come under strain if hopes for future AI revenues are scaled back.",
+   "source": "Mind & Machine Weekly, 29 Nov",
+   "url": "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-29-november"
   },
   {
    "section": "Business",
-   "headline": "Nvidia halts server shipments to four Southeast Asian countries",
-   "summary": "Partners were told to stop sending servers with Nvidia chips to Malaysia, Singapore, Thailand and Indonesia, the FT reported.",
-   "source": "Sam on AI (citing FT and Reuters), 28 Nov",
-   "url": "https://samonai.substack.com/p/ai-brief-november-28-2026"
+   "headline": "Dow has best week since October 2022",
+   "summary": "US stocks rallied after Jensen Huang's return to Nvidia; the S&P 500 had its best week since April 2025.",
+   "source": "FNArena, 30 Nov",
+   "url": "https://fnarena.com/2026/11/30/the-monday-report-30-november-2026/"
   },
   {
    "section": "AI & agents",
-   "headline": "Google sets deadline for Workspace AI agents to switch to MCP",
-   "summary": "Agents will have to use secure interfaces instead of older APIs from 2027, with user confirmations and audit logs by default.",
-   "source": "Sam on AI and RIO Rundown, 28 Nov",
-   "url": "https://samonai.substack.com/p/ai-brief-november-28-2026"
+   "headline": "Banks line up $63bn to finance chips for Anthropic",
+   "summary": "Bank of America, Citigroup, Morgan Stanley and Blackstone are funding Broadcom chips to be leased to Anthropic, one of the biggest AI compute deals on record.",
+   "source": "AI Frontier Daily, 29 Nov",
+   "url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-29"
   },
   {
    "section": "AI & agents",
-   "headline": "Tencent publishes AI drug discovery breakthrough in Nature",
-   "summary": "The Chinese tech firm's paper shows how AI can speed up finding new medicines.",
-   "source": "SCMP via RIO Rundown, 28 Nov",
-   "url": "https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure"
+   "headline": "Anthropic denies Claude is trained to sabotage work",
+   "summary": "The company responded to founders' claims, while acknowledging some limits on its models' ability to do AI research.",
+   "source": "Sam on AI (citing TechCrunch), 29 Nov",
+   "url": "https://samonai.substack.com/p/ai-brief-november-29-2026"
   },
   {
    "section": "AI & agents",
-   "headline": "Kenya wants human approval for AI agent payments",
-   "summary": "The proposal would require a person to sign off on payments that AI agents make.",
-   "source": "Sam on AI, 28 Nov",
-   "url": "https://samonai.substack.com/p/ai-brief-november-28-2026"
+   "headline": "DeepMind says AI self-improvement helped boost Gemini",
+   "summary": "Its chief scientist told the FT that AI systems helped improve the latest Gemini, with humans still steering.",
+   "source": "AI Frontier Daily, 29 Nov",
+   "url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-29"
   }
  ]
 }
