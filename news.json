@@ -1,69 +1,69 @@
 {
- "date": "2026-12-01",
- "dateLabel": "Tue 1 Dec 2026",
+ "date": "2026-12-02",
+ "dateLabel": "Wed 2 Dec 2026",
  "items": [
   {
    "section": "World",
-   "headline": "Israel approves first foreign stabilisation force for Gaza",
-   "summary": "The cabinet cleared a pilot deployment of the US-backed International Stabilisation Force; Kosovo, Albania and Morocco have signed up.",
-   "source": "Al Jazeera, 30 Nov",
-   "url": "https://www.aljazeera.com/tag/gaza/"
+   "headline": "Trump says Turkey will drop Russian air defences for F-35s",
+   "summary": "Trump said Turkiye would give up its Russian defence systems and receive US F-35 fighter jets.",
+   "source": "Al Jazeera, 1 Dec",
+   "url": "https://www.aljazeera.com/news/"
   },
   {
    "section": "World",
-   "headline": "Iran hits US bases and civilian sites in the Gulf",
-   "summary": "The strikes followed a lull in attacks, and blasts of unknown cause were reported in southern Iran.",
-   "source": "Al Jazeera, 30 Nov",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
+   "headline": "More than 100 dead as migrant boat capsizes off Mauritania",
+   "summary": "The boat was carrying migrants when it overturned off the West African coast.",
+   "source": "Al Jazeera, 1 Dec",
+   "url": "https://www.aljazeera.com/africa/"
   },
   {
    "section": "World",
-   "headline": "Germany and Italy warn Ukraine against widening the war",
-   "summary": "The caution follows Ukrainian strikes on Russian targets off Libya and in the Baltic.",
-   "source": "Al Jazeera, 30 Nov",
+   "headline": "Israeli attacks kill four in Gaza as UK urges more aid",
+   "summary": "Britain called for more aid to be allowed into the territory.",
+   "source": "Al Jazeera, 1 Dec",
+   "url": "https://www.aljazeera.com/middle-east/"
+  },
+  {
+   "section": "Business",
+   "headline": "FTSE 100 starts December at a two-week high",
+   "summary": "The index rose 0.84% to 10,785.39, led by banks and energy firms and helped by stronger-than-expected UK factory data.",
+   "source": "Reuters via MarketScreener, 1 Dec",
+   "url": "https://www.marketscreener.com/news/ftse-100-closes-at-two-week-high-on-gains-in-commodities-banks-ce7851dfd18aff27"
+  },
+  {
+   "section": "Business",
+   "headline": "Warren Buffett dies at 96",
+   "summary": "The investor built Berkshire Hathaway into one of the world's biggest companies.",
+   "source": "Al Jazeera, 1 Dec",
+   "url": "https://www.aljazeera.com/us-canada/"
+  },
+  {
+   "section": "Business",
+   "headline": "UK unveils strategy to draw private money into defence",
+   "summary": "The government set out plans to boost private investment in the defence industry.",
+   "source": "Al Jazeera, 1 Dec",
    "url": "https://www.aljazeera.com/europe/"
   },
   {
-   "section": "Business",
-   "headline": "Vistry plunges as housebuilders drag FTSE 100 flat",
-   "summary": "The index closed at 10,695.16, down 0.03%, after Vistry announced a share sale and warned on profits.",
-   "source": "BBN Times and Ad Hoc News, 30 Nov",
-   "url": "https://www.bbntimes.com/financial/ftse-100-closes-flat-at-10-695-16-as-vistry-s-75-collapse-sinks-housebuilders"
-  },
-  {
-   "section": "Business",
-   "headline": "FTSE 100 eyes 11,000 as banks and miners lead",
-   "summary": "Banks are boosted by expectations of looser Bank of England capital rules, and December is historically the index's strongest month.",
-   "source": "Invezz, 30 Nov",
-   "url": "https://invezz.com/ie/news/2026/11/30/ftse-100-closes-in-on-11000-could-december-deliver-a-new-record/"
-  },
-  {
-   "section": "Business",
-   "headline": "US warns of worsening investment climate in China",
-   "summary": "Washington flagged a significant deterioration in conditions for investors in China.",
-   "source": "Al Jazeera, 30 Nov",
+   "section": "AI & agents",
+   "headline": "Jensen Huang tells Congress he did nothing wrong",
+   "summary": "The reinstated Nvidia chief gave closed-door testimony to US lawmakers.",
+   "source": "Al Jazeera, 1 Dec",
    "url": "https://www.aljazeera.com/us-canada/"
   },
   {
    "section": "AI & agents",
-   "headline": "Anthropic delays its next model and calls for binding AI rules",
-   "summary": "Dario Amodei said pretraining moved from November to January and over 100 staff shifted to safety work; he backs laws letting agencies test and block frontier models.",
-   "source": "DEV News Digest and Bloomberg, 30 Nov",
-   "url": "https://dev.to/magnus_ferm/dev-news-digest-30-nov-2026-1800-80a"
+   "headline": "OpenAI proposes shared limits on how capable AI can become",
+   "summary": "Sam Altman and Greg Brockman called for caps raised step by step as safeguards are proven, without naming thresholds.",
+   "source": "Best Productivity Resources, 1 Dec",
+   "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-1-december-2026"
   },
   {
    "section": "AI & agents",
-   "headline": "Amazon to sell its Trainium AI chips to outside customers",
-   "summary": "The move, confirmed as AWS re:Invent opens, challenges Nvidia.",
-   "source": "AI Frontier Daily, 30 Nov",
-   "url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-30"
-  },
-  {
-   "section": "AI & agents",
-   "headline": "China Telecom releases model trained only on Huawei chips",
-   "summary": "Xing4.1 Preview is an open model with 285 billion parameters, trained on 8,192 Huawei Ascend chips.",
-   "source": "Sam on AI, 30 Nov",
-   "url": "https://samonai.substack.com/p/ai-brief-november-30-2026"
+   "headline": "UK prime minister seeks AI safety pact",
+   "summary": "The government has also set up a Cabinet committee on AI, while the AI Security Institute warns AI could speed its own development.",
+   "source": "ai.info, 1 Dec",
+   "url": "https://ai.info/daily/2026-12-01"
   }
  ]
 }
